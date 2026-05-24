@@ -20,6 +20,63 @@ jangkem	1	6
 cluthak	1	5
 plonga plongo	1	3
 mbegegeg	1	3
+bego	1	4
+tolol	1	5
+dungu	1	5
+goblok	1	6
+idiot	1	6
+bodoh	1	4
+pandir	1	3
+kampret	1	6
+bajingan	1	8
+bangsat	1	8
+brengsek	1	7
+asu	1	7
+celeng	1	5
+jancok	1	8
+jancuk	1	8
+cok	1	7
+taek	1	6
+tai	1	6
+dancok	1	8
+matamu	1	5
+mampus	1	6
+sialan	1	6
+bejat	1	7
+kurang ajar	1	7
+budek	1	3
+tuli	1	3
+lelet	1	3
+males	1	3
+pemalas	1	4
+pengecut	1	5
+pecundang	1	5
+cemen	1	4
+lebay	1	3
+alay	1	3
+norak	1	3
+culun	1	4
+kampungan	1	4
+jahat	1	4
+licik	1	5
+curang	1	6
+munafik	1	6
+pengkhianat	1	7
+# ── Indonesian Hate (2) ──────────────────────────────────────────────────
+kafir	2	7
+sesat	2	6
+murtad	2	7
+anjing china	2	9
+pribumi	2	5
+cina	2	6
+babi	2	7
+monyet	2	6
+negro	2	7
+teroris	2	8
+komunis	2	7
+pki	2	7
+separatis	2	7
+# ── Indonesian Threat (4) ────────────────────────────────────────────────
 pukul	4	5
 tendang	4	4
 siksa	4	7
@@ -33,6 +90,26 @@ rudal	4	5
 senjata	4	4
 pistol	4	4
 racun	4	6
+bunuh	4	9
+bunuh diri	4	9
+tikam	4	8
+bacok	4	8
+tembak	4	8
+penggal	4	9
+mutilasi	4	9
+bakar	4	7
+serang	4	6
+gebuk	4	5
+hajar	4	5
+keroyok	4	7
+sandera	4	8
+borgol	4	5
+penjara	4	4
+hukum	4	3
+laporkan	4	3
+doxxing	4	8
+sebar data	4	8
+# ── Indonesian Promo/Scam (8) ────────────────────────────────────────────
 penipuan	8	7
 tipu	8	5
 penipu	8	7
@@ -40,12 +117,61 @@ scam	8	8
 palsu	8	6
 hoaks	8	5
 hoax	8	5
+gratisan	8	4
+hadiah palsu	8	7
+klik link ini	8	7
+transfer dulu	8	8
+dp dulu	8	6
+wajib bayar	8	6
+investasi bodong	8	9
+arisan online	8	7
+binary option	8	8
+trading abal	8	8
+robot trading	8	7
+member premium	8	5
+daftar sekarang	8	4
+kaya mendadak	8	7
+pasif income	8	6
+cuan gede	8	5
+giveaway palsu	8	8
+undian berhadiah	8	7
+bunga rendah	8	5
+pinjaman tanpa jaminan	8	6
+# ── Indonesian Phishing (16) ─────────────────────────────────────────────
+verifikasi akun	16	7
+konfirmasi password	16	9
+reset password segera	16	8
+akun diblokir	16	7
+login segera	16	6
+klik tautan	16	5
+bit.ly	16	6
+tinyurl	16	6
+curigacuriga.com	16	8
+rek bca palsu	16	9
+nomor rekening baru	16	7
+# ── Indonesian NSFW (128) ────────────────────────────────────────────────
+bokep	128	9
+ngentot	128	9
+memek	128	9
+kontol	128	9
+toket	128	8
+bugil	128	8
+telanjang	128	7
+esek esek	128	8
+bispak	128	8
+pelacur	128	9
+sundal	128	8
+jablay	128	7
+lonte	128	8
+gigolo	128	7
+om om	128	5
+ml yuk	128	8
+video panas	128	8
+foto hot	128	7
 #
 # ── English Extended ─────────────────────────────────────────────────────
+# Badword (1)
 prick	1	7
-dick	129	8
-cock	129	8
-pussy	129	8
 ass	1	5
 jerk	1	5
 dumbass	1	6
@@ -53,12 +179,97 @@ stupid	1	4
 loser	1	4
 freak	1	4
 creep	1	5
-pervert	130	7
+idiot	1	5
+moron	1	5
+imbecile	1	6
+dimwit	1	5
+nitwit	1	4
+numbskull	1	4
+airhead	1	4
+jackass	1	7
+bastard	1	7
+bitch	1	8
+asshole	1	8
+douche	1	6
+douchebag	1	7
+scumbag	1	7
+screw you	1	6
+go to hell	1	6
+shut up	1	4
+dumbf*ck	1	7
+# Hate (2)
+racist	2	8
+bigot	2	7
+nazi	2	9
+white supremacist	2	10
+slur	2	7
+antisemitic	2	9
+islamophobic	2	8
+homophobic	2	8
+transphobic	2	8
+xenophobic	2	8
+sexist	2	7
+misogynist	2	8
+incel	2	6
+subhuman	2	9
+vermin	2	8
+parasite	2	7
+# Threat (4)
 predator	4	8
 stalk	4	5
+kill	4	8
+murder	4	9
+assault	4	7
+beat up	4	6
+shoot	4	8
+stab	4	8
+bomb	4	9
+explode	4	8
+kidnap	4	9
+abduct	4	9
+blackmail	4	8
+extort	4	8
+threaten	4	7
+doxx	4	8
+swat	4	7
+# Phishing (16)
 hack	16	5
 phish	16	8
 malware	16	8
 trojan	16	7
 ransomware	16	9
 keylogger	16	8
+spyware	16	8
+rootkit	16	9
+botnet	16	8
+exploit	16	7
+zero-day	16	8
+credential stuffing	16	9
+man in the middle	16	8
+sql injection	16	8
+xss	16	7
+verify your account	16	8
+click here now	16	6
+your account is suspended	16	8
+update your payment	16	8
+confirm your identity	16	7
+limited time offer	16	5
+act now	16	4
+# NSFW (128)
+dick	129	8
+cock	129	8
+pussy	129	8
+pervert	130	7
+nude	128	7
+naked	128	7
+porn	128	9
+xxx	128	9
+onlyfans	128	6
+sex tape	128	8
+nudes	128	8
+send nudes	128	9
+erotic	128	6
+fetish	128	6
+hookup	128	5
+boobs	128	7
+tits	128	7
