@@ -1,0 +1,64 @@
+# ToxiFilter Wordlist Format
+# Format: word [TAB category_id] [TAB weight]
+# Categories: 1=badword 2=hate 4=threat 8=promo 16=phishing 128=nsfw
+# Weight: 1-10 (default 5)
+#
+# ── Indonesian Extended ──────────────────────────────────────────────────
+bolot	1	4
+keblinger	1	3
+pekok	1	4
+berengsek	1	7
+keparat	1	6
+sinting	1	4
+gila	1	3
+edan	1	3
+gendeng	1	4
+ndangkal	1	5
+koplak	1	5
+cangkeman	1	6
+jangkem	1	6
+cluthak	1	5
+plonga plongo	1	3
+mbegegeg	1	3
+pukul	4	5
+tendang	4	4
+siksa	4	7
+culik	4	8
+ancam	4	6
+teror	4	7
+begal	4	7
+rampok	4	6
+rampas	4	5
+rudal	4	5
+senjata	4	4
+pistol	4	4
+racun	4	6
+penipuan	8	7
+tipu	8	5
+penipu	8	7
+scam	8	8
+palsu	8	6
+hoaks	8	5
+hoax	8	5
+#
+# ── English Extended ─────────────────────────────────────────────────────
+prick	1	7
+dick	129	8
+cock	129	8
+pussy	129	8
+ass	1	5
+jerk	1	5
+dumbass	1	6
+stupid	1	4
+loser	1	4
+freak	1	4
+creep	1	5
+pervert	130	7
+predator	4	8
+stalk	4	5
+hack	16	5
+phish	16	8
+malware	16	8
+trojan	16	7
+ransomware	16	9
+keylogger	16	8
